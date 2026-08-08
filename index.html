@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSA Execution & Complexity Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <header class="control-panel">
+            <h1 class="logo">DSA <span>Visualizer</span></h1>
+
+            <div class="controls-group">
+                
+                <div class="control-item">
+                    <label for="algoSelect">Algorithm</label>
+                    <select id="algoSelect">
+                        <option value="bubble">Bubble Sort — O(n²)</option>
+                        <option value="selection">Selection Sort — O(n²)</option>
+                        <option value="insertion">Insertion Sort — O(n²)</option>
+                    </select>
+                </div>
+
+                
+                <div class="control-item">
+                    <label for="arraySize">Size: <span id="sizeValue">30</span></label>
+                    <input type="range" id="arraySize" min="10" max="80" value="30">
+                </div>
+
+                
+                <div class="control-item">
+                    <label for="speedSelect">Speed</label>
+                    <input type="range" id="speedSelect" min="1" max="100" value="50">
+                </div>
+            </div>
+
+          
+            <div class="button-group">
+                <button id="generateBtn" class="btn btn-secondary">New Array</button>
+                <button id="startBtn" class="btn btn-primary">Start</button>
+            </div>
+        </header>
+
+        >
+        <main class="visualizer-stage">
+            <div id="arrayContainer" class="array-container"></div>
+        </main>
+
+       
+        <footer class="metrics-panel">
+            <div class="metric-card">
+                <span class="metric-label">Comparisons</span>
+                <span id="compCount" class="metric-value">0</span>
+            </div>
+            <div class="metric-card">
+                <span class="metric-label">Swaps</span>
+                <span id="swapCount" class="metric-value">0</span>
+            </div>
+            <div class="metric-card">
+                <span class="metric-label">Time Elapsed</span>
+                <span id="timeElapsed" class="metric-value">0.00s</span>
+            </div>
+            <div class="metric-card highlight">
+                <span class="metric-label">Time Complexity</span>
+                <span id="timeComplexity" class="metric-value">O(n²)</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
